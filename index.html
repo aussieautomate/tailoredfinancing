@@ -1,0 +1,1752 @@
+﻿<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY Tailored Financing | Expert Mortgage & Finance Brokers in Australia</title>
+  <meta name="description" content="Stop overpaying on your loan. MY Tailored Financing helps Australians buy property, refinance, and access finance without the bank runaround. Book a free 15-min call today." />
+  <meta property="og:title" content="MY Tailored Financing | Expert Mortgage & Finance Brokers" />
+  <meta property="og:description" content="Stop overpaying on your loan. Get expert finance advice tailored to your goals , home loans, investment, refinance, car, and business finance." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <!-- Calendly widget script -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ─── DESIGN TOKENS ─── */
+    :root {
+      --navy:      #0f2444;
+      --navy-mid:  #1a3560;
+      --blue:      #1d4ed8;
+      --blue-lt:   #3b82f6;
+      --green:     #059669;
+      --green-lt:  #d1fae5;
+      --gold:      #f59e0b;
+      --slate:     #475569;
+      --light:     #f8fafc;
+      --border:    #e2e8f0;
+      --radius:    10px;
+      --shadow:    0 4px 24px rgba(15,36,68,.10);
+      --shadow-lg: 0 12px 48px rgba(15,36,68,.16);
+    }
+
+    /* ─── UTILS ─── */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section--alt { background: var(--light); }
+    .section--dark { background: var(--navy); color: #fff; }
+    .badge {
+      display: inline-block;
+      background: var(--green-lt);
+      color: var(--green);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 99px;
+      margin-bottom: 16px;
+    }
+    .badge--blue {
+      background: #dbeafe;
+      color: var(--blue);
+    }
+    .heading-xl {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      color: var(--navy);
+    }
+    .heading-lg {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -.01em;
+      color: var(--navy);
+    }
+    .heading-md {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .subtext {
+      font-size: 1.1rem;
+      color: var(--slate);
+      margin-top: 16px;
+      max-width: 600px;
+    }
+    .text-center { text-align: center; }
+    .text-center .subtext { margin-left: auto; margin-right: auto; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      border: none;
+      transition: transform .15s, box-shadow .15s, background .15s;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .btn:active { transform: translateY(0); }
+    .btn--primary {
+      background: var(--blue);
+      color: #fff;
+    }
+    .btn--primary:hover { background: #1e40af; }
+    .btn--outline {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+    .btn--outline:hover { background: var(--navy); color: #fff; }
+    .btn--white {
+      background: #fff;
+      color: var(--navy);
+    }
+    .btn--white:hover { background: #f1f5f9; }
+    .btn--lg { padding: 20px 40px; font-size: 1.1rem; border-radius: 12px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .flex-center { display: flex; align-items: center; justify-content: center; }
+    .mt-8  { margin-top: 8px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-32 { margin-top: 32px; }
+    .mt-48 { margin-top: 48px; }
+
+    /* ─── NAV ─── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0 24px;
+      transition: background .3s, box-shadow .3s;
+    }
+    .nav.scrolled {
+      background: rgba(255,255,255,.97);
+      box-shadow: 0 2px 16px rgba(15,36,68,.10);
+      backdrop-filter: blur(8px);
+    }
+    .nav__inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav__logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: color .3s;
+    }
+    .nav.scrolled .nav__logo { color: var(--navy); }
+    .nav__logo-icon {
+      width: 36px; height: 36px;
+      background: var(--blue);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    .nav__links a {
+      font-size: .95rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.85);
+      transition: color .2s;
+    }
+    .nav__links a:hover { color: #fff; }
+    .nav.scrolled .nav__links a { color: var(--slate); }
+    .nav.scrolled .nav__links a:hover { color: var(--navy); }
+    .nav__cta {
+      background: var(--blue);
+      color: #fff !important;
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-weight: 700 !important;
+    }
+    .nav.scrolled .nav__cta { background: var(--blue); color: #fff !important; }
+    .nav__hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+      outline: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .nav__hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: background .3s;
+    }
+    .nav.scrolled .nav__hamburger span { background: var(--navy); }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, rgba(10,30,56,.94) 0%, rgba(15,36,68,.90) 40%, rgba(26,53,96,.92) 100%), url('https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1920&q=80') center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(29,78,216,.25) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(5,150,105,.15) 0%, transparent 60%);
+    }
+    .hero__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 64px;
+      position: relative;
+      z-index: 1;
+      padding: 120px 0 80px;
+    }
+    .hero__eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      color: #93c5fd;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 99px;
+      margin-bottom: 24px;
+    }
+    .hero__eyebrow::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: #4ade80;
+      border-radius: 50%;
+    }
+    .hero__heading {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      color: #fff;
+    }
+    .hero__heading em {
+      font-style: normal;
+      color: #60a5fa;
+    }
+    .hero__sub {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,.72);
+      margin-top: 20px;
+      line-height: 1.65;
+      max-width: 480px;
+    }
+    .hero__actions {
+      display: flex;
+      gap: 16px;
+      margin-top: 36px;
+      flex-wrap: wrap;
+    }
+    .hero__trust {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-top: 48px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      flex-wrap: wrap;
+    }
+    .hero__trust-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .hero__trust-num {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+    }
+    .hero__trust-label {
+      font-size: .8rem;
+      color: rgba(255,255,255,.55);
+      margin-top: 2px;
+    }
+    .hero__divider {
+      width: 1px; height: 40px;
+      background: rgba(255,255,255,.15);
+    }
+    .hero__card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.15);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 32px;
+      position: relative;
+    }
+    .hero__card-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--green-lt);
+      color: var(--green);
+      font-size: .75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 20px;
+    }
+    .hero__card-tag::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+    }
+    .hero__card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .hero__card p {
+      font-size: .9rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.55;
+    }
+    .hero__card-divider {
+      height: 1px;
+      background: rgba(255,255,255,.12);
+      margin: 20px 0;
+    }
+    .hero__card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero__card-list-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .9rem;
+      color: rgba(255,255,255,.8);
+    }
+    .hero__card-list-item::before {
+      content: '✓';
+      width: 20px; height: 20px;
+      background: var(--green);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .65rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .hero__card-btn {
+      display: block;
+      background: var(--blue);
+      color: #fff;
+      text-align: center;
+      font-weight: 700;
+      font-size: .95rem;
+      padding: 14px;
+      border-radius: 10px;
+      margin-top: 24px;
+      cursor: pointer;
+      transition: background .2s, transform .15s;
+      border: none;
+      width: 100%;
+    }
+    .hero__card-btn:hover { background: #1e40af; transform: translateY(-1px); }
+
+    /* ─── PAIN POINTS ─── */
+    .pain {
+      background: var(--navy);
+      padding: 80px 0;
+    }
+    .pain__intro {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .pain__intro .heading-lg { color: #fff; }
+    .pain__intro .subtext { color: rgba(255,255,255,.6); margin: 12px auto 0; }
+    .pain__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .pain__card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 16px;
+      padding: 32px 28px;
+      transition: background .2s, transform .2s;
+    }
+    .pain__card:hover { background: rgba(255,255,255,.1); transform: translateY(-4px); }
+    .pain__icon {
+      width: 52px; height: 52px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      flex-shrink: 0;
+    }
+    .pain__icon i { font-size: 1.3rem; color: #60a5fa; }
+    .service-card__icon i { font-size: 1.3rem; }
+    .service-card__icon--blue i  { color: var(--blue); }
+    .service-card__icon--green i { color: var(--green); }
+    .service-card__icon--gold i  { color: #92400e; }
+    .service-card__icon--purple i{ color: #7c3aed; }
+    .service-card__icon--teal i  { color: #0d9488; }
+    .service-card__icon--red i   { color: #dc2626; }
+    .booking__perk-icon i { font-size: 1rem; color: #93c5fd; }
+    .btn i { font-size: .9em; }
+    .service-card__link i { font-size: .8rem; transition: transform .2s; }
+    .service-card__link:hover i { transform: translateX(4px); }
+    .pain__card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .pain__card p {
+      font-size: .9rem;
+      color: rgba(255,255,255,.6);
+      line-height: 1.6;
+    }
+    .pain__cta-row {
+      text-align: center;
+      margin-top: 56px;
+    }
+    .pain__cta-row p {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.9);
+      margin-bottom: 20px;
+    }
+
+    /* ─── SERVICES ─── */
+    .services__header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px;
+    }
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-card:hover {
+      border-color: var(--blue-lt);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+    .service-card__icon {
+      width: 52px; height: 52px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      flex-shrink: 0;
+    }
+    .service-card__icon--blue { background: #dbeafe; }
+    .service-card__icon--green { background: #d1fae5; }
+    .service-card__icon--gold  { background: #fef3c7; }
+    .service-card__icon--purple{ background: #ede9fe; }
+    .service-card__icon--teal  { background: #ccfbf1; }
+    .service-card__icon--red   { background: #fee2e2; }
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: .9rem;
+      color: var(--slate);
+      line-height: 1.6;
+      flex: 1;
+    }
+    .service-card__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .875rem;
+      font-weight: 700;
+      color: var(--blue);
+      margin-top: 20px;
+      cursor: pointer;
+      transition: gap .2s;
+    }
+    .service-card__link:hover { gap: 10px; }
+
+    /* ─── HOW IT WORKS ─── */
+    .steps {
+      display: flex;
+      gap: 0;
+      position: relative;
+    }
+    .steps::before {
+      content: '';
+      position: absolute;
+      top: 32px; left: calc(100% / 4);
+      right: calc(100% / 4);
+      height: 2px;
+      background: var(--border);
+      z-index: 0;
+    }
+    .step {
+      flex: 1;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .step__num {
+      width: 64px; height: 64px;
+      background: var(--blue);
+      color: #fff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      border: 4px solid #fff;
+      box-shadow: 0 0 0 2px var(--blue);
+    }
+    .step h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .step p {
+      font-size: .875rem;
+      color: var(--slate);
+      line-height: 1.55;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials__header { text-align: center; margin-bottom: 56px; }
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .testimonial-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+    .testimonial-card__stars {
+      color: var(--gold);
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+    .testimonial-card__quote {
+      font-size: .95rem;
+      color: var(--slate);
+      line-height: 1.7;
+      font-style: italic;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .testimonial-card__quote::before {
+      content: '\201C';
+      font-size: 3rem;
+      color: #dbeafe;
+      font-family: 'Playfair Display', serif;
+      line-height: 0;
+      vertical-align: -1.2rem;
+      margin-right: 4px;
+    }
+    .testimonial-card__author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .testimonial-card__avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: .9rem;
+      flex-shrink: 0;
+    }
+    .testimonial-card__name {
+      font-weight: 700;
+      font-size: .95rem;
+      color: var(--navy);
+    }
+    .testimonial-card__meta {
+      font-size: .8rem;
+      color: var(--slate);
+      margin-top: 2px;
+    }
+
+    /* ─── BOOKING ─── */
+    .booking {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .booking::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -120px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(29,78,216,.3) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .booking__inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .booking__content .heading-lg { color: #fff; }
+    .booking__content .subtext { color: rgba(255,255,255,.65); }
+    .booking__perks {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .booking__perk {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .booking__perk-icon {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .booking__perk-text strong {
+      display: block;
+      font-size: .95rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .booking__perk-text span {
+      font-size: .85rem;
+      color: rgba(255,255,255,.55);
+    }
+    .booking__embed {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      min-height: 640px;
+      box-shadow: var(--shadow-lg);
+    }
+    .calendly-inline-widget {
+      min-width: 100%;
+      height: 640px;
+    }
+
+    /* ─── BLOG ─── */
+    .blog__header { text-align: center; margin-bottom: 56px; }
+    .blog-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: box-shadow .2s, transform .2s;
+    }
+    .blog-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+    .blog-card__img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+      transition: transform .5s ease;
+    }
+    .blog-card:hover .blog-card__img { transform: scale(1.04); }
+    .blog-card { overflow: hidden; }
+    .blog-card__body { padding: 28px; }
+    .blog-card__tag {
+      display: inline-block;
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: #dbeafe;
+      padding: 3px 10px;
+      border-radius: 99px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-bottom: 12px;
+    }
+    .blog-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+    .blog-card p {
+      font-size: .875rem;
+      color: var(--slate);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .blog-card__meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: .8rem;
+      color: #94a3b8;
+    }
+    .blog-card__read {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 700;
+      color: var(--blue);
+      font-size: .875rem;
+      cursor: pointer;
+      transition: gap .2s;
+    }
+    .blog-card__read:hover { gap: 8px; }
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar {
+      background: #fff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 32px 0;
+    }
+    .trust-bar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .trust-bar__item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .trust-bar__num {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .trust-bar__label {
+      font-size: .8rem;
+      color: var(--slate);
+      font-weight: 500;
+    }
+    .trust-bar__sep {
+      width: 1px; height: 48px;
+      background: var(--border);
+    }
+
+    /* ─── FAQ ─── */
+    .faq__list {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .faq__item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq__question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      cursor: pointer;
+      gap: 16px;
+    }
+    .faq__question span {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .faq__toggle {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: var(--slate);
+      flex-shrink: 0;
+      transition: background .2s, border-color .2s;
+    }
+    .faq__item.open .faq__toggle {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #fff;
+    }
+    .faq__answer {
+      display: none;
+      font-size: .95rem;
+      color: var(--slate);
+      line-height: 1.7;
+      padding-bottom: 20px;
+    }
+    .faq__item.open .faq__answer { display: block; }
+
+    /* ─── FLOATING CTA ─── */
+    .floating-cta {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: .95rem;
+      padding: 14px 24px;
+      border-radius: 99px;
+      box-shadow: 0 8px 32px rgba(29,78,216,.45);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform .2s, box-shadow .2s, background .2s;
+      border: none;
+    }
+    .floating-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(29,78,216,.55);
+      background: #1e40af;
+    }
+    .floating-cta__dot {
+      width: 8px; height: 8px;
+      background: #4ade80;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .4; }
+    }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      background: #07142a;
+      color: rgba(255,255,255,.6);
+      padding: 64px 0 32px;
+    }
+    .footer__grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer__brand p {
+      font-size: .9rem;
+      line-height: 1.65;
+      margin-top: 16px;
+      max-width: 280px;
+    }
+    .footer__brand .nav__logo {
+      color: #fff;
+    }
+    .footer__col h4 {
+      font-size: .875rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+    .footer__col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer__col ul li a {
+      font-size: .9rem;
+      color: rgba(255,255,255,.55);
+      transition: color .2s;
+    }
+    .footer__col ul li a:hover { color: #fff; }
+    .footer__bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer__bottom p { font-size: .8rem; }
+    .footer__disclaimer {
+      font-size: .75rem;
+      color: rgba(255,255,255,.35);
+      margin-top: 20px;
+      line-height: 1.6;
+      max-width: 800px;
+    }
+
+    /* ─── ABOUT SPLIT ─── */
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 520px;
+    }
+    .about-split__photo {
+      overflow: hidden;
+      position: relative;
+    }
+    .about-split__photo img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .7s ease;
+    }
+    .about-split__photo:hover img { transform: scale(1.04); }
+    .about-split__content {
+      background: var(--navy);
+      padding: 80px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .about-split__content .heading-lg { color: #fff; }
+    .about-split__content .subtext { color: rgba(255,255,255,.65); max-width: 100%; }
+    .about-split__stats {
+      display: flex;
+      gap: 48px;
+      margin: 36px 0;
+    }
+    .about-split__stat-num {
+      display: block;
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #60a5fa;
+      line-height: 1;
+      font-family: 'Inter', sans-serif;
+    }
+    .about-split__stat-label {
+      font-size: .875rem;
+      color: rgba(255,255,255,.55);
+      margin-top: 6px;
+      display: block;
+      max-width: 140px;
+      line-height: 1.4;
+    }
+    /* ─── MOBILE ─── */
+    @media (max-width: 1024px) {
+      .about-split { grid-template-columns: 1fr; }
+      .about-split__photo { height: 320px; }
+      .about-split__content { padding: 56px 40px; }
+      .about-split__stats { gap: 32px; }
+      .grid-3, .grid-4, .pain__grid, .testimonials__grid { grid-template-columns: 1fr 1fr; }
+      .booking__inner { grid-template-columns: 1fr; gap: 40px; }
+      .footer__grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+
+    @media (max-width: 768px) {
+      .about-split { grid-template-columns: 1fr; }
+      .about-split__photo { height: 260px; }
+      .about-split__content { padding: 48px 28px; }
+      .about-split__stats { flex-direction: column; gap: 20px; }
+      .section { padding: 64px 0; }
+      .hero__grid { grid-template-columns: 1fr; gap: 40px; padding: 120px 0 60px; }
+      .hero__heading { font-size: 2.4rem; }
+      .grid-2, .grid-3, .grid-4, .pain__grid, .testimonials__grid { grid-template-columns: 1fr; }
+      .steps { flex-direction: column; gap: 32px; }
+      .steps::before { display: none; }
+      .nav__links { display: none; }
+      .nav__hamburger { display: flex; }
+      .trust-bar__sep { display: none; }
+      .footer__grid { grid-template-columns: 1fr; gap: 24px; }
+      .footer__bottom { flex-direction: column; text-align: center; }
+      .floating-cta { bottom: 16px; right: 16px; padding: 12px 20px; font-size: .875rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ NAV -->
+  <nav class="nav" id="mainNav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <div class="nav__logo-icon">M</div>
+        MY Tailored Financing
+      </a>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#blog">Resources</a></li>
+        <li><a href="#booking" class="nav__cta">Book Free Call �,</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Menu" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay (hidden by default) -->
+  <div id="mobileMenu" style="display:none;position:fixed;inset:0;z-index:99;background:var(--navy);padding:100px 32px 40px;flex-direction:column;gap:32px;">
+    <a href="#services" style="font-size:1.5rem;font-weight:700;color:#fff;" onclick="toggleMobileMenu()">Services</a>
+    <a href="#how-it-works" style="font-size:1.5rem;font-weight:700;color:#fff;" onclick="toggleMobileMenu()">How It Works</a>
+    <a href="#testimonials" style="font-size:1.5rem;font-weight:700;color:#fff;" onclick="toggleMobileMenu()">Reviews</a>
+    <a href="#blog" style="font-size:1.5rem;font-weight:700;color:#fff;" onclick="toggleMobileMenu()">Resources</a>
+    <a href="#booking" onclick="toggleMobileMenu()" class="btn btn--primary btn--lg" style="text-align:center;justify-content:center;">Book Free Call</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">Australian Finance Broker</div>
+          <h1 class="hero__heading">
+            Stop Leaving Money<br/>
+            on the Table with<br/>
+            <em>Your Loan</em>
+          </h1>
+          <p class="hero__sub">
+            Most Australians are stuck on the wrong loan, with the wrong bank, paying way more than they should be. We compare hundreds of products to find the deal that actually suits you , not the bank.
+          </p>
+          <div class="hero__actions">
+            <button class="btn btn--primary btn--lg" onclick="openCalendly()">
+              <i class="fa-solid fa-calendar-check"></i> Book a Free 15-Min Call
+            </button>
+            <a href="#services" class="btn btn--outline btn--lg" style="color:#fff;border-color:rgba(255,255,255,.35);">
+              See Our Services
+            </a>
+          </div>
+          <div class="hero__trust">
+            <div class="hero__trust-item">
+              <span class="hero__trust-num">40+</span>
+              <span class="hero__trust-label">Lenders Compared</span>
+            </div>
+            <div class="hero__divider"></div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-num">100%</span>
+              <span class="hero__trust-label">Free to You</span>
+            </div>
+            <div class="hero__divider"></div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-num">5★</span>
+              <span class="hero__trust-label">Client Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="hero__card-tag">Spots Available This Week</div>
+          <h3>Get Your Free Finance Review</h3>
+          <p>15 minutes. No obligation. Walk away with a clear picture of what you can borrow and which loan suits your goals.</p>
+          <div class="hero__card-divider"></div>
+          <ul class="hero__card-list">
+            <li class="hero__card-list-item">Find out exactly how much you can borrow</li>
+            <li class="hero__card-list-item">Discover if you're on the right rate</li>
+            <li class="hero__card-list-item">Get a roadmap for your financial goal</li>
+            <li class="hero__card-list-item">We handle all the bank paperwork for you</li>
+          </ul>
+          <button class="hero__card-btn" onclick="openCalendly()">
+            <i class="fa-solid fa-calendar-check" style="margin-right:8px;"></i>Choose a Time. It's Free.
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-bar__inner">
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">$0</span>
+        <span class="trust-bar__label">Cost to You</span>
+      </div>
+      <div class="trust-bar__sep"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">40+</span>
+        <span class="trust-bar__label">Lenders on Panel</span>
+      </div>
+      <div class="trust-bar__sep"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">Same Day</span>
+        <span class="trust-bar__label">Response</span>
+      </div>
+      <div class="trust-bar__sep"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">MFAA</span>
+        <span class="trust-bar__label">Accredited Member</span>
+      </div>
+      <div class="trust-bar__sep"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">Australian Credit Licence</span>
+        <span class="trust-bar__label">Fully Licensed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ PAIN POINTS -->
+  <section class="pain" id="pain-points">
+    <div class="container">
+      <div class="pain__intro">
+        <span class="badge" style="background:rgba(255,255,255,.1);color:#93c5fd;">Sound familiar?</span>
+        <h2 class="heading-lg" style="color:#fff;">The loan process is broken.<br/>Here's what most people face.</h2>
+        <p class="subtext">If any of these hit close to home , you're not alone. And more importantly, there's a better way.</p>
+      </div>
+      <div class="pain__grid">
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-building-columns"></i></div>
+          <h3>"My bank just said no , now what?"</h3>
+          <p>Banks have narrow lending policies. A decline from one lender doesn't mean you can't get a loan , it means you need to speak to the right people.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-chart-bar"></i></div>
+          <h3>"I have no idea how much I can borrow."</h3>
+          <p>Borrowing capacity varies wildly between lenders. Without an expert in your corner, you could be aiming too low , or applying with the wrong bank.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-file-lines"></i></div>
+          <h3>"The paperwork and process is overwhelming."</h3>
+          <p>Payslips, tax returns, bank statements, credit checks... The admin alone is enough to make most people give up. We handle all of it.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+          <h3>"I think I'm paying too much on my current loan."</h3>
+          <p>Rates have changed significantly. If you haven't reviewed your loan recently, you could be paying thousands more than you need to each year.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>"I don't know which lender to trust."</h3>
+          <p>There are hundreds of loan products out there. Low rate doesn't always mean best deal , fees, flexibility, and offset accounts all matter.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon"><i class="fa-solid fa-clock"></i></div>
+          <h3>"I don't have time to research all of this."</h3>
+          <p>Between work, family, and life , who has time to compare dozens of lenders? That's exactly what we're here for. Let us do the legwork.</p>
+        </div>
+      </div>
+      <div class="pain__cta-row">
+        <p>We solve all of these. And it doesn't cost you a cent.</p>
+        <button class="btn btn--white btn--lg" onclick="openCalendly()">
+          <i class="fa-solid fa-calendar-check"></i> Book Your Free Call
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="services__header">
+        <span class="badge badge--blue">What We Do</span>
+        <h2 class="heading-lg">Finance solutions for every goal</h2>
+        <p class="subtext">Whether you're buying your first home, growing a property portfolio, or consolidating debt , we've got you covered.</p>
+      </div>
+      <div class="grid-3">
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--blue"><i class="fa-solid fa-house"></i></div>
+          <h3>Home Loans</h3>
+          <p>Buying your first home or your next one? We compare hundreds of home loan products from over 40 lenders to find you the right rate, structure, and features.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--green"><i class="fa-solid fa-arrows-rotate"></i></div>
+          <h3>Refinancing</h3>
+          <p>Still on your original loan? You could be saving thousands. We'll review your current loan, compare the market, and switch you across , with no hassle.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--gold"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Investment Property Loans</h3>
+          <p>Structuring your investment loan correctly can be the difference between a good investment and a great one. We'll help you borrow smart and maximise capacity.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--purple"><i class="fa-solid fa-car"></i></div>
+          <h3>Car & Asset Finance</h3>
+          <p>Purchasing a vehicle , personal or work? We'll find competitive car loan rates and chattel mortgage options to keep your repayments manageable.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--teal"><i class="fa-solid fa-building"></i></div>
+          <h3>Business & Commercial Finance</h3>
+          <p>Business loans, commercial property, equipment finance, and more. We understand business cash flow and structure deals that work for your operation.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="service-card">
+          <div class="service-card__icon service-card__icon--red"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Debt Consolidation</h3>
+          <p>Juggling multiple debts, credit cards, or personal loans? We can consolidate them into a single, manageable repayment , often at a much lower rate.</p>
+          <span class="service-card__link" onclick="openCalendly()">Get started <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </div>
+      <div class="text-center mt-48">
+        <p style="color:var(--slate);font-size:1rem;margin-bottom:20px;">Not sure what you need? That's what the free call is for.</p>
+        <button class="btn btn--primary btn--lg" onclick="openCalendly()"><i class="fa-solid fa-calendar-check"></i> Book a Free 15-Min Chat</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ HOW IT WORKS -->
+  <section class="section section--alt" id="how-it-works">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:56px;">
+        <span class="badge">Simple Process</span>
+        <h2 class="heading-lg">From conversation to approval<br/>in 4 easy steps</h2>
+        <p class="subtext">We've made the process as smooth as possible. Most clients are surprised by how straightforward it is.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">1</div>
+          <h3>Book a Free Call</h3>
+          <p>Pick a time that suits you. We'll have a quick, no-pressure chat about your situation and what you're trying to achieve.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">2</div>
+          <h3>We Search the Market</h3>
+          <p>We compare 40+ lenders and hundreds of loan products to find the best fit for your goals, income, and financial position.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">3</div>
+          <h3>We Handle the Paperwork</h3>
+          <p>Once you're happy with a recommendation, we manage the entire application process end-to-end. No bank queues, no confusion.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">4</div>
+          <h3>Approval & Settlement</h3>
+          <p>We liaise with your lender and other parties until your loan is approved and settled. We stay in your corner the whole way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ ABOUT SPLIT -->
+  <section class="about-split">
+    <div class="about-split__photo">
+      <img
+        src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=900&q=80"
+        alt="Finance broker in consultation"
+        loading="lazy"
+        style="object-position: center 20%;"
+      />
+    </div>
+    <div class="about-split__content">
+      <span class="badge" style="background:rgba(255,255,255,.1);color:#93c5fd;">Why Work With Us</span>
+      <h2 class="heading-lg">We're in your corner<br/>from call to settlement.</h2>
+      <p class="subtext">Going to a bank means talking to someone whose job is to sell you that bank's products. A broker's job is the opposite , to find you the best deal possible, regardless of which lender provides it. And our service is completely free to you.</p>
+      <div class="about-split__stats">
+        <div>
+          <span class="about-split__stat-num">40+</span>
+          <span class="about-split__stat-label">Lenders compared for every client</span>
+        </div>
+        <div>
+          <span class="about-split__stat-num">$0</span>
+          <span class="about-split__stat-label">Always free to you</span>
+        </div>
+        <div>
+          <span class="about-split__stat-num">5.0</span>
+          <span class="about-split__stat-label">Average Google rating</span>
+        </div>
+      </div>
+      <button class="btn btn--primary" onclick="openCalendly()">
+        <i class="fa-solid fa-calendar-check"></i> Book a Free Call
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <span class="badge">Client Stories</span>
+        <h2 class="heading-lg">Real people. Real results.</h2>
+        <p class="subtext" style="margin:12px auto 0;">Don't just take our word for it , here's what clients have said about their experience.</p>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            I'd been with the same bank for 12 years and assumed they were giving me their best rate. After a 15-minute call, I found out I was overpaying by over $400 a month. The refinance was done in 3 weeks and I couldn't be happier.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#1d4ed8;">SL</div>
+            <div>
+              <div class="testimonial-card__name">Sarah L.</div>
+              <div class="testimonial-card__meta">Refinanced Home Loan · Sydney, NSW</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            As a first home buyer I was completely overwhelmed. They explained everything clearly, helped me figure out exactly what I could afford, and held my hand through the whole process. Settlement was smooth and stress-free.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#059669;">JM</div>
+            <div>
+              <div class="testimonial-card__name">James M.</div>
+              <div class="testimonial-card__meta">First Home Buyer · Melbourne, VIC</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            I run a small business and needed a commercial loan quickly. They found me a lender who actually understood my situation and got approval within a week. Other brokers had told me it wasn't possible. Highly recommended.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#7c3aed;">TC</div>
+            <div>
+              <div class="testimonial-card__name">Tracy C.</div>
+              <div class="testimonial-card__meta">Business Finance · Brisbane, QLD</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            We were purchasing an investment property interstate and were nervous about the process. They guided us through every step, got us a great rate, and even pointed out tax structuring things our accountant missed. Exceptional service.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#b45309;">DR</div>
+            <div>
+              <div class="testimonial-card__name">David & Rachel N.</div>
+              <div class="testimonial-card__meta">Investment Property · Perth, WA</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            I had a complicated situation , self-employed with variable income and some credit history issues. They knew exactly which lenders to approach, and I got approved where others told me to wait two more years.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#0891b2;">AP</div>
+            <div>
+              <div class="testimonial-card__name">Alex P.</div>
+              <div class="testimonial-card__meta">Home Loan · Adelaide, SA</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__quote">
+            The debt consolidation was honestly life-changing. I was juggling three credit cards and a personal loan and barely keeping my head above water. Now I have one repayment, a lower interest rate, and real breathing room.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" style="background:#be185d;">KW</div>
+            <div>
+              <div class="testimonial-card__name">Karen W.</div>
+              <div class="testimonial-card__meta">Debt Consolidation · Gold Coast, QLD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ BOOKING / CALENDLY -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="booking__inner">
+        <div class="booking__content">
+          <span class="badge" style="background:rgba(255,255,255,.1);color:#93c5fd;">Book Your Free Call</span>
+          <h2 class="heading-lg" style="color:#fff;">15 minutes could save you<br/>thousands of dollars.</h2>
+          <p class="subtext">No obligation. No hard sell. Just a plain-English conversation about your situation and what's possible.</p>
+          <div class="booking__perks">
+            <div class="booking__perk">
+              <div class="booking__perk-icon"><i class="fa-solid fa-calendar-check"></i></div>
+              <div class="booking__perk-text">
+                <strong>15 Minutes, Completely Free</strong>
+                <span>Book online and choose a time that fits your schedule , mornings, evenings, or weekends.</span>
+              </div>
+            </div>
+            <div class="booking__perk">
+              <div class="booking__perk-icon"><i class="fa-solid fa-comments"></i></div>
+              <div class="booking__perk-text">
+                <strong>No Jargon, No Pressure</strong>
+                <span>We'll explain everything in plain English and only recommend what's genuinely right for you.</span>
+              </div>
+            </div>
+            <div class="booking__perk">
+              <div class="booking__perk-icon"><i class="fa-solid fa-lock"></i></div>
+              <div class="booking__perk-text">
+                <strong>100% Confidential</strong>
+                <span>Your financial information is private. We're bound by the Privacy Act and our professional obligations.</span>
+              </div>
+            </div>
+            <div class="booking__perk">
+              <div class="booking__perk-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="booking__perk-text">
+                <strong>We Work For You, Not the Bank</strong>
+                <span>Our job is to get you the best outcome , brokers are legally required to act in your best interest.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking__embed">
+          <!-- 
+            ╔══════════════════════════════════════════════════════════�,
+            ║  REPLACE the URL below with your actual Calendly link.   ║
+            ║  e.g. https://calendly.com/yourusername/15min            ║
+            ╚══════════════════════════════════════════════════════════╝
+          -->
+          <div
+            class="calendly-inline-widget"
+            data-url="https://calendly.com/YOUR-CALENDLY-USERNAME/15min?hide_event_type_details=1&hide_gdpr_banner=1&primary_color=1d4ed8"
+            style="min-width:320px;height:640px;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:56px;">
+        <span class="badge">Common Questions</span>
+        <h2 class="heading-lg">Answers before you call</h2>
+        <p class="subtext">Here are the questions we get most often. Can't find yours? Book a call and ask us directly.</p>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item open">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>Do I pay anything for using a mortgage broker?</span>
+            <div class="faq__toggle">−</div>
+          </div>
+          <div class="faq__answer">
+            No. Our service is completely free to you. Mortgage brokers are paid a commission by the lender after your loan settles , it doesn't change the rate or product you receive, and we're legally required to act in your best interest (best interests duty).
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>How is a broker different from going directly to a bank?</span>
+            <div class="faq__toggle">+</div>
+          </div>
+          <div class="faq__answer">
+            When you go to a bank, they only show you their own products. A broker compares dozens of lenders and hundreds of loan products to find the best fit for your individual situation , saving you time, and often money.
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>How long does the loan process take?</span>
+            <div class="faq__toggle">+</div>
+          </div>
+          <div class="faq__answer">
+            It varies depending on the type of loan and lender, but typically a home loan takes 3–6 weeks from application to settlement. We'll give you a realistic timeline upfront and keep you updated throughout.
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>What documents do I need to provide?</span>
+            <div class="faq__toggle">+</div>
+          </div>
+          <div class="faq__answer">
+            Generally you'll need recent payslips, last two years' tax returns (if self-employed), bank statements, ID, and details of any existing debts or assets. Don't stress , we'll send you a clear checklist and help you gather everything.
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>Can you help if I've been declined by a bank?</span>
+            <div class="faq__toggle">+</div>
+          </div>
+          <div class="faq__answer">
+            Absolutely. Different lenders have different policies , a decline from one lender is not the end of the road. We know which lenders are most likely to say yes for your specific situation and can often find a path forward.
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__question" onclick="toggleFaq(this)">
+            <span>Will applying for a loan hurt my credit score?</span>
+            <div class="faq__toggle">+</div>
+          </div>
+          <div class="faq__answer">
+            We run an initial soft assessment that doesn't affect your credit score. A credit check is only run once we've found the right lender and you're happy to proceed , and we'll always explain this before it happens.
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-48">
+        <button class="btn btn--primary btn--lg" onclick="openCalendly()"><i class="fa-solid fa-calendar-check"></i> Still have questions? Book a Free Call</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ BLOG -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="blog__header">
+        <span class="badge">Finance Resources</span>
+        <h2 class="heading-lg">Straight-talking finance guides</h2>
+        <p class="subtext" style="margin:12px auto 0;">No jargon. No bank bias. Just practical articles to help you make better financial decisions.</p>
+      </div>
+      <div class="grid-3">
+        <article class="blog-card">
+          <img class="blog-card__img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&q=80" alt="House keys on property contract" loading="lazy" />
+          <div class="blog-card__body">
+            <span class="blog-card__tag">Home Loans</span>
+            <h3>Fixed vs Variable: Which Loan Type Actually Suits You in 2025?</h3>
+            <p>The rate debate is back. Here's a clear breakdown of the pros, cons, and who each option is really suited to , without the sales spin.</p>
+            <div class="blog-card__meta">
+              <span>5 min read · Jun 2025</span>
+              <span class="blog-card__read" onclick="openCalendly()">Read more →</span>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img class="blog-card__img" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700&q=80" alt="Financial planning documents and calculator" loading="lazy" />
+          <div class="blog-card__body">
+            <span class="blog-card__tag">Refinancing</span>
+            <h3>How to Tell If You're Paying Too Much on Your Mortgage (And What To Do About It)</h3>
+            <p>A simple checklist to work out if your current loan is still competitive , and the exact steps to take if it's not.</p>
+            <div class="blog-card__meta">
+              <span>4 min read · May 2025</span>
+              <span class="blog-card__read" onclick="openCalendly()">Read more →</span>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card">
+          <img class="blog-card__img" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80" alt="Investment property city buildings" loading="lazy" />
+          <div class="blog-card__body">
+            <span class="blog-card__tag">Investing</span>
+            <h3>Borrowing to Invest in Property: The Basics Most First-Time Investors Miss</h3>
+            <p>Investment loans are structured differently to owner-occupier loans. Getting this wrong can cost you significantly at tax time , here's what to know.</p>
+            <div class="blog-card__meta">
+              <span>6 min read · Apr 2025</span>
+              <span class="blog-card__read" onclick="openCalendly()">Read more →</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-48">
+        <a href="#blog" class="btn btn--outline">View All Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FINAL CTA STRIP -->
+  <section style="background:var(--blue);padding:64px 0;">
+    <div class="container text-center">
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.75rem);color:#fff;font-weight:800;line-height:1.2;">
+        Your financial goal is closer than you think.
+      </h2>
+      <p style="color:rgba(255,255,255,.75);font-size:1.1rem;margin:16px auto 32px;max-width:520px;">
+        One free 15-minute call is all it takes to get a clear plan and the right loan behind you.
+      </p>
+      <button class="btn btn--white btn--lg" onclick="openCalendly()">
+        <i class="fa-solid fa-calendar-check"></i> Book Your Free Call Now
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="nav__logo">
+            <div class="nav__logo-icon">M</div>
+            MY Tailored Financing
+          </div>
+          <p>Independent mortgage and finance brokers helping Australians get the right loan for their goals , not the bank's bottom line.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Home Loans</a></li>
+            <li><a href="#services">Refinancing</a></li>
+            <li><a href="#services">Investment Loans</a></li>
+            <li><a href="#services">Car Finance</a></li>
+            <li><a href="#services">Business Finance</a></li>
+            <li><a href="#services">Debt Consolidation</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#testimonials">Client Reviews</a></li>
+            <li><a href="#blog">Resources</a></li>
+            <li><a href="#faq">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Get in Touch</h4>
+          <ul>
+            <li><a href="#booking" onclick="openCalendly()">Book a Free Call</a></li>
+            <li><a href="mailto:hello@mytailoredfinancing.com.au">Email Us</a></li>
+            <li><a href="https://mytailoredfinancing.com.au" target="_blank" rel="noopener">mytailoredfinancing.com.au</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__disclaimer">
+        MY Tailored Financing is a registered credit representative. Credit services are provided under an Australian Credit Licence. This website provides general information only and does not constitute financial advice. Your financial situation is unique and the information and services provided may not be appropriate for your circumstances. We recommend seeking independent financial advice before making any financial decisions.
+      </p>
+      <div class="footer__bottom">
+        <p>© 2025 MY Tailored Financing. All rights reserved.</p>
+        <p>
+          <a href="#" style="margin-right:16px;color:rgba(255,255,255,.4);font-size:.8rem;">Privacy Policy</a>
+          <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Terms of Use</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════ FLOATING CTA -->
+  <button class="floating-cta" onclick="openCalendly()" id="floatingCta" style="display:none;">
+    <i class="fa-solid fa-calendar-check"></i>
+    Book Free Call
+  </button>
+
+  <!-- ═══════════════════════════════════════════ SCRIPTS -->
+  <script>
+    // ─── Nav scroll state
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+
+    // ─── Floating CTA: show after scrolling past hero
+    const floatingCta = document.getElementById('floatingCta');
+    const heroEl = document.querySelector('.hero');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        floatingCta.style.display = entry.isIntersecting ? 'none' : 'flex';
+      });
+    }, { threshold: 0.1 });
+    observer.observe(heroEl);
+
+    // ─── FAQ accordion
+    function toggleFaq(questionEl) {
+      const item = questionEl.parentElement;
+      const toggle = questionEl.querySelector('.faq__toggle');
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq__item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq__toggle').textContent = '+';
+      });
+      // Open if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        toggle.textContent = '−';
+      }
+    }
+
+    // ─── Mobile menu
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const isOpen = menu.style.display === 'flex';
+      menu.style.display = isOpen ? 'none' : 'flex';
+    }
+
+    // ─── Calendly popup opener
+    // Replace the URL below with your actual Calendly scheduling link.
+    function openCalendly() {
+      Calendly.initPopupWidget({
+        url: 'https://calendly.com/YOUR-CALENDLY-USERNAME/15min?hide_event_type_details=1&hide_gdpr_banner=1&primary_color=1d4ed8'
+      });
+      return false;
+    }
+
+    // ─── Smooth anchor scrolling with offset for fixed nav
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.pageYOffset - 80;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
